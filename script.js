@@ -49,9 +49,11 @@ function draw() {
         // Bar height based on amplitude
         const barHeight = (amplitude / 250) * (canvas.height / 2);
 
-        // Colour changes depending on amplitude
-        const hue = (amplitude / 255) * 360;
+        // Colour changes depending on amplitude + time
+        const hue = (amplitude / 255) * 360 + performance.now() * 0.02;
         ctx.fillStyle = `hsl(${hue}, 60%, 70%)`;
+        ctx.shadowBlur = 15;
+        ctx.shadowColor = `hsl(${hue}, 80%, 75%)`;
 
         // Draw mirrored bars
         ctx.fillRect(

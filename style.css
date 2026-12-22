@@ -1,5 +1,5 @@
 body {
-    background-color: black;
+    background-image: linear-gradient(to bottom, black, rgb(41, 13, 87), rgb(33, 0, 83));
 }
 
 h1 {
@@ -22,4 +22,5 @@ input[type="file"]::file-selector-button {
     border-style: groove;
     border-color: #85a5e0;
     font-family: "Chokokutai", sans-serif;
+    cursor:pointer;
 }
