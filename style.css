@@ -1,0 +1,25 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    font-family: "Chokokutai", system-ui;
+    color:aquamarine;
+}
+
+p {
+    color:aqua;
+    font-family: "Audiowide", sans-serif;
+}
+
+input {
+    color:#85c1e0;
+    font-family: "Audiowide", sans-serif;
+}
+input[type="file"]::file-selector-button {
+    background-color: #858be0;
+    color: #3d242c;
+    border-style: groove;
+    border-color: #85a5e0;
+    font-family: "Chokokutai", sans-serif;
+}
